@@ -49,5 +49,8 @@
     "tsx": "^4.19.1",
     "typescript": "^5.6.3",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "debug": "npm:@unabandoned/debug@^5.0.0"
   }
 }
