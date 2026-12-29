@@ -1,4 +1,4 @@
-import { defineConfig } from "tsup";
+import { defineConfig } from "tsdown";
 
 export default defineConfig({
   entry: {
@@ -7,8 +7,9 @@ export default defineConfig({
   },
   format: ["esm", "cjs"],
   dts: true,
-  clean: true,
   sourcemap: true,
   target: "es2022",
   outDir: "dist",
+  // Keep the .js and .d.ts names that package.json points to.
+  fixedExtension: false,
 });
