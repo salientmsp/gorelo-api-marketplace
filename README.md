@@ -162,7 +162,7 @@ npm run typecheck   # tsc --noEmit
 npm run test        # vitest
 npm run matrix      # regenerate FEATURE-MATRIX.md + feature-matrix.json
 npm run matrix:check# CI anti-drift gate
-npm run build       # ESM + CJS + d.ts via tsup
+npm run build       # ESM + CJS + d.ts via tsdown
 npm run ci          # typecheck + test + matrix:check
 ```
 
